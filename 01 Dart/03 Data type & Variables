@@ -1,0 +1,22 @@
+//Data type & Variables انواع البيانات و المتغيرات
+
+//(1)Data type هو اللي بيحدد نوع البيانات اللي هتتخزن في المتغير زي النصوص والأرقام الصحيحة والأرقام العشرية
+//string:للنصوص    int:للارقام الصحيحه      double:للارقام العشريه
+
+//variables   ده الاسم بتاع المكان اللي انا حجزته في الميموري ده انا اللي بسميه اي اسم
+
+//value دي القيمه المخزنه
+
+//data type + variables = value ;   دي الصوره العامه
+
+void main() {
+  String name = "ahmed";
+  int age = 20;
+  double height = 179.5;
+
+  print(name);
+  print(age);
+  print(height);
+
+  print("my name is $name");//هنا حطيت علامه الدولار علشان اجيب قيمه المتغير المتخزنه عندي 
+}
