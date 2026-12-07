@@ -1,0 +1,21 @@
+import 'dart:io'; // دي المكتبة المسؤولة عن Input & Output
+
+void main() {
+  print('Enter your name:');
+
+  String name = stdin.readLineSync()!;
+
+  print('Welcome $name');
+}
+
+// import 'dart:io'; بنستورد مكتبة جاهزة للتعامل مع الإدخال والإخراج
+
+// print() لطباعة رسالة على الشاشة.
+
+// stdin.readLineSync() لاستقبال البيانات اللي المستخدم بيكتبها
+
+// String name بنخزن الاسم في متغير نصي
+
+// $name بنستخدمها علشان نطبع قيمة المتغير داخل النص
+
+// ! معناها إننا بنأكد للغة إن القيمة مش فارغة من نوع null
