@@ -1,0 +1,8 @@
+//Operators
+//+,-,*,/,%
+void main() {
+  double num1 = 5;//عادي ادي للدابل عدد صحيح لانه 5.0
+  double num2 = 1.0;
+  double result = num1 + num2;
+  print(result);
+}
