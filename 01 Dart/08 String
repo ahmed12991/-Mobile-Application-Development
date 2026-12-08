@@ -1,0 +1,72 @@
+void main() {
+
+  // النص الأساسي
+  String text = "  Hello Dart Programming  ";
+
+  // =========================
+  // 1. Properties - الخصائص
+  // =========================
+
+  print(text.length); 
+  // عدد الحروف والمسافات في النص
+
+  print(text.isEmpty);
+  // هل النص فارغ النتيجة: false
+
+  print(text.isNotEmpty);
+  // هل النص غير فارغ النتيجة: true
+
+
+  // =========================
+  // 2. Methods - الدوال
+  // =========================
+
+  print(text.toUpperCase());
+  // تحويل كل الحروف إلى Capital
+
+  print(text.toLowerCase());
+  // تحويل كل الحروف إلى Small
+
+  print(text.trim());
+  // حذف المسافات من البداية والنهاية
+
+  print(text.contains("Dart"));
+  // التأكد هل كلمة Dart موجودة داخل النص
+
+  print(text.startsWith("  Hello"));
+  // التأكد هل النص يبدأ بالكلمة Hello
+
+  print(text.endsWith("  "));
+  // التأكد هل النص ينتهي بمسافتين
+
+  print(text.replaceAll("Dart", "Flutter"));
+  // استبدال كلمة Dart بكلمة Flutter
+
+  print(text.substring(2, 7));
+  // استخراج جزء من النص من الموقع 2 إلى قبل الموقع 7
+
+  print(text.split(" "));
+  // تقسيم النص عند كل مسافة
+
+
+  // =========================
+  // 3. Symbols - الرموز
+  // =========================
+
+  String firstName = "Ahmed";
+  String lastName = "Hafez";
+
+  // + دمج نصين مع بعض
+  print(firstName + " " + lastName);
+
+  // $ طباعة قيمة متغير داخل النص
+  print("My name is $firstName");
+
+  // ${} تنفيذ تعبير داخل النص
+  print("5 + 5 = ${5 + 5}");
+
+  // [] الوصول إلى حرف باستخدام موقعه
+  print(firstName[0]);
+  // النتيجة: A
+
+}
