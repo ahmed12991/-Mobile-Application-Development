@@ -4,7 +4,7 @@ void main() {
   String text = "  Hello Dart Programming  ";
 
   // =========================
-  // 1. Properties - الخصائص
+  // 1 Properties الخصائص
   // =========================
 
   print(text.length); 
@@ -18,7 +18,7 @@ void main() {
 
 
   // =========================
-  // 2. Methods - الدوال
+  // 2 Methods الدوال
   // =========================
 
   print(text.toUpperCase());
@@ -50,7 +50,7 @@ void main() {
 
 
   // =========================
-  // 3. Symbols - الرموز
+  // 3 Symbols  الرموز
   // =========================
 
   String firstName = "Ahmed";
