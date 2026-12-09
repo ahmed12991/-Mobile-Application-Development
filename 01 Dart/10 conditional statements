@@ -1,0 +1,28 @@
+//conditional statements : الجمل الشرطيه
+/*
+جمل بنستخدمها في البرمجه علشان نخلي البرنامج ياخد قرار بناءا 
+علي شروط معينه وينفذ اوامر مختلفه حسب اذا كان الشرط اتحقق ولا لا
+ ==,<,>,<=,>=,!=
+ (1) if : لو
+ (2) else if : طب لو
+ (3) else :غير كده
+ */
+import 'dart:io'; //دي المكتبه المسؤله عن ادخال و اخراج البيانات
+
+void main() {
+
+  print("Enter your mark:");
+
+  int mark = int.parse(stdin.readLineSync()!);
+
+  if (mark >= 85) {
+    print("Excellent");
+  } 
+  else if (mark >= 50) {
+    print("Pass");
+  } 
+  else {
+    print("Fail");
+  }
+
+}
