@@ -1,0 +1,11 @@
+//Bool : نوع من البيانات بنستخدمه علشان نخزن قيمه من الاتنبن صح او غلط
+void main() {
+  int age = 16;
+  bool isAdult = age >= 18;
+
+  if (isAdult) {
+    print("صح");
+  } else {
+    print("غلط");
+  }
+}
